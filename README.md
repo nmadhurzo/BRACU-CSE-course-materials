@@ -11,3 +11,14 @@ Coursework from the CSE program at BRAC University.
 | `24241129_CSE321_03` | C programs, Tasks 1-2 |
 | `24241129_CSE321_04` | C program split across ACL, capability and utility files |
 | `321__Project` | Group project: MiniVSFS file system builder and adder |
+
+## CSE420: Compiler Design Lab
+
+All folders are inside `CSE420 Lab`.
+
+| Folder | Contents |
+| --- | --- |
+| `24241129_CSE420_01` | Lexical and syntax analyzer (Flex and Yacc) |
+| `24241129_CSE420_02` | Parser with a symbol table |
+| `24241129_CSE420_03` | Semantic analysis: declaration and type checks |
+| `24241129_CSE420_04` | Two-pass compiler: AST and three-address code generation |
