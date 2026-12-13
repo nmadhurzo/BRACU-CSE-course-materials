@@ -28,3 +28,9 @@ All folders are inside `CSE420 Lab`.
 | Folder | Contents |
 | --- | --- |
 | `428__Project` | Pet image segmentation on the Oxford-IIIT Pet Dataset with U-Net and Attention U-Net (Colab export, Python) |
+
+## CSE437: Data Science
+
+| Folder | Contents |
+| --- | --- |
+| `437__Project` | Life expectancy prediction with regression models: linear, decision tree, random forest, SVR and AdaBoost (Colab export, Python) |
