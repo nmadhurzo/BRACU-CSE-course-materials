@@ -22,3 +22,9 @@ All folders are inside `CSE420 Lab`.
 | `24241129_CSE420_02` | Parser with a symbol table |
 | `24241129_CSE420_03` | Semantic analysis: declaration and type checks |
 | `24241129_CSE420_04` | Two-pass compiler: AST and three-address code generation |
+
+## CSE428: Image Processing
+
+| Folder | Contents |
+| --- | --- |
+| `428__Project` | Pet image segmentation on the Oxford-IIIT Pet Dataset with U-Net and Attention U-Net (Colab export, Python) |
